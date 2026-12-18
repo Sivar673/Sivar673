@@ -34,8 +34,8 @@ My career trajectory is firmly rooted in Applied AI and Software Engineering (SW
 | Project | Tech Stack | Architecture & Impact |
 | :--- | :--- | :--- |
 | 🏋️ **[Titan Metrics](https://titan-metrics.vercel.app/)**<br/>*Live App Spotlight* | Python, FastAPI, SQLite, Next.js  | A full-stack mobile platform structured for online Men's Physique coaching . Engineered data pipelines to process weekly fitness metrics, fully automating user progression tracking for 10+ active clients . |
-| 🤖 **Jarvis** | In development | Live project: coming soon | Project details and repository link will be added when available. |
-| 🛡️ **[OmniGuard](https://github.com/Sivar673/Omniguard)** | Python, YOLOv8, NVIDIA VILA, Nemotron | Live project: coming soon | Warehouse video safety agent that detects PPE violations and aisle hazards, verifies events with vision-language models, and generates incident briefings. |
+| 🤖 **Jarvis** | TBD | In development; repository and live project links will be added when available. |
+| 🛡️ **[OmniGuard](https://github.com/Sivar673/Omniguard)** | Python, YOLOv8, NVIDIA VILA, Nemotron | Warehouse video safety agent for PPE violations and aisle hazards; live project link coming soon. |
 | 📈 **RAD (Real-Time Risk Analysis)** | Python, FastAPI, WebSockets, Snowflake  | Designed a real-time backend evaluating 10,000+ simulated financial positions . Leveraged WebSockets to cut processing time from 30 minutes down to 15 seconds . |
 | 🧠 **Iron Insight MCP** | Python, Fast-MCP, SQLite  | Architected an MCP server enabling natural language AI assistants to query SQLite workout logs . Built pandas data pipelines transforming hypertrophy metrics into actionable insights . |
 

@@ -24,7 +24,7 @@ I'm a B.S. **Computer Science & Statistics** student at the **University of Nort
 
 - 🔭 **Currently:** Year-round **Applied AI & Modeling Intern at SAS**, owning internal agent tooling (*Astro*) and automated LLM red-teaming infrastructure.
 - 🛠️ **Building:** **Jarvis**, a permission-brokered personal AI agent with a hash-chained audit log, and **OmniGuard**, a multi-stream warehouse video safety agent.
-- 🏋️ **Outside of Work:** Competitive Men's Physique athlete applying data engineering to sports science (*Titan Metrics*), plus a big fan of computing history (Engelbart, Kay, Lovelace) and design.
+- 🏋️ **Outside of Work:** Competitive Men's Physique athlete applying data engineering to sports science (*Titan Metrics*).
 
 ---
 

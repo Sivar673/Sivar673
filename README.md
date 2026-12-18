@@ -1,91 +1,111 @@
-<h1 align="center">Rithish Sivakumar</h1>
+<div align="center">
+  <h1>Rithish Sivakumar</h1>
+  <p><strong>CS &amp; Statistics @ UNC Chapel Hill ('28) &nbsp;•&nbsp; Applied AI &amp; Modeling Intern @ SAS</strong></p>
+  <p>Building scalable backend infrastructure, autonomous AI security frameworks, and edge/physical AI systems.</p>
 
-<h3 align="center">Computer Science Student | SWE & Applied AI</h3>
-
-<p align="center">
-  <a href="mailto:sivar@ad.unc.edu">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/rithishsivakumar">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Sivar673">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+  <p>
+    <a href="mailto:sivar@ad.unc.edu">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://linkedin.com/in/rithishsivakumar">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/Sivar673">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a third-year student pursuing a double major in Computer Science and Statistics at the University of North Carolina at Chapel Hill . My technical foundation lies in designing scalable backend infrastructure and autonomous ML evaluation frameworks . 
+I'm a B.S. **Computer Science & Statistics** student at the **University of North Carolina at Chapel Hill** (May 2028) focused on **Applied AI, Backend Systems, and AI Security**. I care about engineering rigor and real architectural tradeoffs—whether that's red-teaming production LLM agents in CI/CD, running quantized models on edge robotics hardware, or shipping full-stack data platforms.
 
-My career trajectory is firmly rooted in Applied AI and Software Engineering (SWE), with a long-term aspiration of driving enterprise technical leadership as a Chief Technology Officer. I prioritize engineering rigor and architectural tradeoffs, whether I am building real-time data ingestion pipelines or deploying robust AI orchestration tools. Outside of enterprise software, I apply data engineering to sports science, actively building and scaling platforms for online men's physique coaching.
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sivar673&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sivar673&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+- 🔭 **Currently:** Year-round **Applied AI & Modeling Intern at SAS**, owning internal agent tooling (*Astro*) and automated LLM red-teaming infrastructure.
+- 🛠️ **Building:** **Jarvis**, a permission-brokered personal AI agent with a hash-chained audit log, and **OmniGuard**, a multi-stream warehouse video safety agent.
+- 🏋️ **Outside of Work:** Competitive Men's Physique athlete applying data engineering to sports science (*Titan Metrics*), plus a big fan of computing history (Engelbart, Kay, Lovelace) and design.
 
 ---
 
-## 🚀 Featured Projects & Ventures
+## 🚀 Featured Projects
 
-| Project | Tech Stack | Architecture & Impact |
+| Project | Stack | Highlights & Impact |
 | :--- | :--- | :--- |
-| 🏋️ **[Titan Metrics](https://titan-metrics.vercel.app/)**<br/>*Live App Spotlight* | Python, FastAPI, SQLite, Next.js  | A full-stack mobile platform structured for online Men's Physique coaching . Engineered data pipelines to process weekly fitness metrics, fully automating user progression tracking for 10+ active clients . |
-| 🤖 **Jarvis** | TBD | In development; repository and live project links will be added when available. |
-| 🛡️ **[OmniGuard](https://github.com/Sivar673/Omniguard)** | Python, YOLOv8, NVIDIA VILA, Nemotron | Warehouse video safety agent for PPE violations and aisle hazards; live project link coming soon. |
-| 📈 **RAD (Real-Time Risk Analysis)** | Python, FastAPI, WebSockets, Snowflake  | Designed a real-time backend evaluating 10,000+ simulated financial positions . Leveraged WebSockets to cut processing time from 30 minutes down to 15 seconds . |
-| 🧠 **Iron Insight MCP** | Python, Fast-MCP, SQLite  | Architected an MCP server enabling natural language AI assistants to query SQLite workout logs . Built pandas data pipelines transforming hypertrophy metrics into actionable insights . |
+| 🤖 **Jarvis**<br/>*In Development* | `Python` `Tauri` | Autonomous personal AI agent with a permission broker (kill switch, path containment, trust boundaries) and voice + desktop approval overlay. Engineered a hash-chained audit log cutting write latency from **21 ms → 163 µs** (**473 tests**, 66/69 mutations killed). |
+| 🛡️ **[OmniGuard](https://github.com/Sivar673/Omniguard)** | `YOLOv8` `NVIDIA VILA` `Nemotron` `Metropolis` `Omniverse` | Two-stage warehouse video safety agent on an L40S GPU scanning **4 RTSP streams (~20 FPS)** and routing flagged clips to VILA + Nemotron for timestamped incident briefings. Synthetic Omniverse fine-tuning boosted rare-hazard recall by **12%**. |
+| 🏋️ **[Titan Metrics](https://titan-metrics.vercel.app/)**<br/>*Live App* | `Python` `FastAPI` `SQLite` `Next.js` | Full-stack mobile platform for online Men's Physique coaching, automating weekly fitness metric pipelines and progression tracking for **10+ active clients**. |
+| 📈 **RAD**<br/>*Real-Time Risk Analysis* | `Python` `FastAPI` `WebSockets` `Snowflake` | Real-time backend evaluating **10,000+ simulated financial positions**, replacing a ~30-minute manual analyst review with **15-second** automated ML risk evaluation. |
+| 🧠 **Iron Insight MCP** | `Python` `FastMCP` `SQLite` `Pandas` | Local MCP server enabling AI assistants to query SQLite workout logs in natural language via Pandas hypertrophy and strength pipelines. |
 
 ---
 
-## 💼 Professional Experience
+## 💼 Experience
 
-### **Applied AI and Modeling Intern | SAS** (May 2026 - Present) 
-* Engineered an automated red-teaming agent and integrated it directly into the ML-Ops (CI) pipeline, reducing production time by 80% .
-* Developed a dynamic evaluation engine that autonomously synthesizes 100+ tailored adversarial attacks, uncovering 25% more edge-case vulnerabilities compared to static baselines .
-* Architected a continuous testing infrastructure mapping 94+ threat vectors across subagents to ensure comprehensive AI safety visibility .
+### **Applied AI & Modeling Intern** — *SAS* `(May 2026 – Present | Cary, NC)`
+- **LLM Red-Teaming Framework (`Python`, `LiteLLM`, `Docker`, `CI/CD`):** Built an in-house CI/CD red-teaming harness testing OWASP Top 10 LLM risks across 10 reusable multi-turn and agent-to-agent strategies. Uncovered **15 vulnerabilities** across two production agents (including indirect prompt injection hidden in DB metadata), cutting new-agent onboarding from **~5 hrs of custom code → 1 YAML config** with 0–100 risk scores and redacted repro reports in **<3 min**.
+- **Astro Internal Platform (`React`, `TypeScript`, `Node.js`):** Retained year-round to own the team's onboarding and repo-creation platform; remodeled its data schema and automated agent-card creation (**~10 → ~3 min**), speeding up new-project onboarding by **50%** and team data access by **30%**.
 
-### **IT Technician | UNC School of Medicine** (Aug 2025 - May 2026) 
-* Delivered targeted remote and in-person support to 200+ users per semester, accelerating overall incident response times .
-* Diagnosed 50+ complex system errors and provided comprehensive error-tracing reports to senior engineers to drive infrastructure fixes .
+### **Software Engineer Intern** — *AATEK GmbH* `(May 2025 – Aug 2025 | Frankfurt, Germany)`
+- Built an offline AI orchestration system for natural-language control of **15+ robotic lab functions** (demoed to **100+ professionals at Automatica 2025**) and a **C++/ROS** multi-robot sync framework pairing a **92%-accuracy** real-time CNN vision pipeline with agentic workflows.
+- Designed low-latency edge-computing infrastructure (**Whisper, Ollama, quantized LLMs**) with GPU-accelerated inference and **Prometheus** telemetry.
 
-### **Software Engineer Intern | AATEK Gmbh** (May 2025 - Aug 2025) 
-* Built an offline AI orchestration system enabling natural language control of 15+ robotic lab functions, presenting the production-ready architecture to 100+ professionals at Automatica 2025 .
-* Developed an autonomous multi-robot synchronization framework, integrating a real-time computer vision pipeline (92% accuracy) with Agentic AI modules .
-* Designed highly reliable edge-computing infrastructure utilizing Whisper and Ollama, optimizing LLM quantization for speed and deploying Prometheus for telemetry .
+### **Founder & President** — *Digital Empowerment Club* `(Oct 2024 – May 2025 | Cary, NC)`
+- Client-facing lead for **4 nonprofit** Next.js/React builds, shipping MVPs in **<14 days** via Atomic Design and driving a **2.5x traffic increase** through programmatic SEO; led **6 workshops** for 30+ student developers and managed headless CMS & CI/CD standards.
 
-### **President | Digital Empowerment Club** (Oct 2024 - May 2025) 
-* Directed full-stack product strategy and orchestrated the complete SDLC for concurrent projects .
-* Drove a 2.5x traffic increase via programmatic SEO and accelerated Next.js MVP deliveries to under 14 days .
+### **IT Technician** — *UNC School of Medicine* `(Aug 2025 – May 2026 | Chapel Hill, NC)`
+- Delivered remote and on-site support to **200+ users/semester** and diagnosed **50+ complex system errors** with error-tracing reports for senior engineers.
 
 ---
 
 ## 🛠️ Technical Stack
 
 **Languages**<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white) 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=sharp&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-**AI, Machine Learning & Robotics**<br/>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) 
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) 
-![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white) 
+**AI, Computer Vision & Robotics**<br/>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NVIDIA](https://img.shields.io/badge/CUDA%20%7C%20NIM%20%7C%20Omniverse-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![ROS](https://img.shields.io/badge/ROS-22314E?style=flat-square&logo=ros&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logoColor=black)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-1F2937?style=flat-square&logoColor=white)
+![FastMCP](https://img.shields.io/badge/FastMCP-4B5563?style=flat-square&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama%20%7C%20Whisper-000000?style=flat-square&logoColor=white)
 
-**Backend & Data**<br/>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) 
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white) 
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) 
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white) 
+**Full-Stack & Data**<br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 
-**Infrastructure & Web**<br/>
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) 
-![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white) 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) 
+**Infrastructure & DevOps**<br/>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Git](https://img.shields.io/badge/Git%20%7C%20CI%2FCD-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sivar673&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sivar673&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
